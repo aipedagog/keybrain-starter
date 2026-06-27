@@ -1,0 +1,23 @@
+# Личные и приватные данные (НЕ в публичный git)
+# Якорь на корень: прячем содержимое папок, но оставляем README (чтобы папка была видна на клоне)
+# и демо в examples/ (оно вне этих правил, не с корня).
+/ai-clone/*
+!/ai-clone/README.md
+/business/*
+!/business/README.md
+
+# Секреты
+.env
+.env.local
+.env.*.local
+.claude/settings.local.json
+
+# Зависимости и сборка
+node_modules/
+.next/
+dist/
+build/
+
+# Системное
+.DS_Store
+*.log
