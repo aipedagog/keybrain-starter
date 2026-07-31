@@ -1,3 +1,9 @@
+---
+type: "business"
+title: "economics: экономика"
+tags: ["examples", "ceramics", "business"]
+timestamp: 2026-06-27
+---
 # economics: экономика
 
 **Посуда:**

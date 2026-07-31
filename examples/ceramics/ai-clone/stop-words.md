@@ -1,3 +1,9 @@
+---
+type: "ai-clone"
+title: "stop-words: чего агент не делает никогда"
+tags: ["examples", "ceramics", "ai-clone"]
+timestamp: 2026-06-27
+---
 # stop-words: чего агент не делает никогда
 
 **Слова, которые не использую про свои вещи:**

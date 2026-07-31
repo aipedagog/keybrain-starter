@@ -1,3 +1,9 @@
+---
+type: "ai-clone"
+title: "voice: как отвечать"
+tags: ["examples", "ceramics", "ai-clone"]
+timestamp: 2026-06-27
+---
 # voice: как отвечать
 
 **С клиентами:**

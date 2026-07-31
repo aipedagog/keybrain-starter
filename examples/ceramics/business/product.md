@@ -1,3 +1,9 @@
+---
+type: "business"
+title: "product: что продаём"
+tags: ["examples", "ceramics", "business"]
+timestamp: 2026-06-27
+---
 # product: что продаём
 
 **Два направления:**

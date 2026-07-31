@@ -1,3 +1,10 @@
+---
+type: "ai-clone"
+title: "principles: красные линии"
+description: "Принципы, которыми не поступлюсь никогда:"
+tags: ["examples", "ceramics", "ai-clone"]
+timestamp: 2026-06-27
+---
 # principles: красные линии
 
 Принципы, которыми не поступлюсь никогда:

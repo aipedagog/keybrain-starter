@@ -1,3 +1,9 @@
+---
+type: "business"
+title: "marketing: каналы и конкуренты"
+tags: ["examples", "ceramics", "business"]
+timestamp: 2026-06-27
+---
 # marketing: каналы и конкуренты
 
 **Каналы:**
